@@ -23,7 +23,7 @@ trap 'rm -rf "$STAGE"' EXIT
 
 PLUGIN_DIR="$STAGE/$PLUGIN_NAME"
 mkdir -p "$PLUGIN_DIR/dist"
-cp plugin.json package.json main.py README.md "$PLUGIN_DIR/"
+cp plugin.json package.json main.py README.md LICENSE "$PLUGIN_DIR/"
 cp dist/index.js dist/index.js.map "$PLUGIN_DIR/dist/"
 
 echo "Creating zip..."

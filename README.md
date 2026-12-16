@@ -19,7 +19,7 @@ Open the plugin from the Quick Access Menu, enter the PC's IP address and port u
 ./build.sh
 ```
 
-Installs dependencies, bundles `src/index.tsx` into `dist/index.js`, and packages `plugin.json`, `package.json`, `main.py`, `README.md`, and `dist/` into `decky-hardware-monitor.zip` at the repo root, ready to install.
+Installs dependencies, bundles `src/index.tsx` into `dist/index.js`, and packages `plugin.json`, `package.json`, `main.py`, `README.md`, `LICENSE`, and `dist/` into `decky-hardware-monitor.zip` at the repo root, ready to install.
 
 (To just rebuild the frontend without producing a zip: `pnpm i && pnpm run build`.)
 

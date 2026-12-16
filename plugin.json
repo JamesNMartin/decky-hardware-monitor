@@ -1,6 +1,11 @@
 {
   "name": "Hardware Monitor",
   "author": "James Martin",
-  "flags": ["debug"],
-  "api_version": 1
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["monitoring", "hardware", "pc"],
+    "description": "Live CPU, GPU, memory and disk dashboard for a PC on your network, read from Open Hardware Monitor or Libre Hardware Monitor.",
+    "image": "https://opengraph.githubassets.com/1/JamesNMartin/decky-hardware-monitor"
+  }
 }
