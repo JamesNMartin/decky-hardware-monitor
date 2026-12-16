@@ -1,6 +1,6 @@
 {
   "name": "decky-hardware-monitor",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Live Open/Libre Hardware Monitor dashboard for the Steam Deck Quick Access Menu",
   "author": "James Martin",
   "license": "BSD-3-Clause",
